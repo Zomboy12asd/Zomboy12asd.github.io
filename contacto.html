@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V&C Diesel Automotriz Vargas | Contacto</title>
+    <!-- FontAwesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Enlace a tu hoja de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header id="header" class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/WhatsApp Image 2026-06-13 at 8.31.22 PM.jpeg" alt="Logo V&C Diesel" class="logo-img">
+            </a>
+            
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li> <!-- 'active' en Contacto -->
+                </ul>
+            </nav>
+            
+            <!-- El botón superior se puede ocultar aquí ya que están en la misma página, o dejarlo como ancla hacia abajo -->
+            <a href="#formulario" class="btn-primary">Agendar Cita</a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ENCABEZADO DE LA PÁGINA DE CONTACTO -->
+        <section class="page-header" style="background-image: linear-gradient(rgba(5, 8, 14, 0.75), rgba(5, 8, 14, 0.95)), url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="page-header-content">
+                <h1 class="fade-in-up">Comunícate con Nosotros</h1>
+                <p class="fade-in-up delay-1">Estamos listos para brindarte la mejor solución automotriz en Cusco.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PRINCIPAL DE CONTACTO -->
+        <section class="contact-section" id="formulario">
+            <div class="container">
+                <div class="contact-wrapper">
+                    
+                    <!-- Lado Izquierdo: Información y Mapa -->
+                    <div class="contact-info-panel animate-on-scroll slide-up">
+                        <h2>Información de <span>Contacto</span></h2>
+                        <p>¿Tienes dudas sobre un servicio, buscas un repuesto específico o necesitas agendar una revisión? Escríbenos o visítanos directamente en nuestro taller.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h3>Nuestra Dirección</h3>
+                                    <p>Av. Evitamiento Lote. D APV. Quispiquilla Chico<br>San Sebastián - Cusco</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h3>Llámanos</h3>
+                                    <p>+51 900 000 000</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h3>Correo Electrónico</h3>
+                                    <p>contacto@vycdiesel.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                                <div>
+                                    <h3>Horario de Atención</h3>
+                                    <p>Lunes a Sábado: 8:00 AM - 6:00 PM<br>Domingos: Previa cita</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mapa Embebido (Opcional: Reemplazar src por uno real de Google Maps) -->
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15513.791557878842!2d-71.9332!3d-13.5321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDMyJzU1LjYiUyA3McKwNTUnNTkuNSJX!5e0!3m2!1ses!2spe!4v1680000000000!5m2!1ses!2spe" 
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- Lado Derecho: Formulario de Contacto -->
+                    <div class="contact-form-panel animate-on-scroll slide-up delay-1">
+                        <h2>Envíanos un <span>Mensaje</span></h2>
+                        <form action="#" class="contact-form" onsubmit="event.preventDefault(); alert('¡Gracias! Hemos recibido tu mensaje y nos pondremos en contacto contigo a la brevedad.');">
+                            
+                            <div class="form-group">
+                                <label for="nombre">Nombre Completo</label>
+                                <div class="input-container">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group half">
+                                    <label for="telefono">Teléfono / WhatsApp</label>
+                                    <div class="input-container">
+                                        <i class="fas fa-phone"></i>
+                                        <input type="tel" id="telefono" placeholder="Tu número" required>
+                                    </div>
+                                </div>
+                                <div class="form-group half">
+                                    <label for="vehiculo">Marca y Modelo del Vehículo</label>
+                                    <div class="input-container">
+                                        <i class="fas fa-car"></i>
+                                        <input type="text" id="vehiculo" placeholder="Ej: Toyota Hilux 2020">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="asunto">Asunto / Servicio Requerido</label>
+                                <div class="input-container">
+                                    <i class="fas fa-wrench"></i>
+                                    <select id="asunto" required>
+                                        <option value="" disabled selected>Selecciona una opción</option>
+                                        <option value="mantenimiento">Mantenimiento General</option>
+                                        <option value="diagnostico">Escaneo y Diagnóstico</option>
+                                        <option value="repuestos">Cotización de Repuestos</option>
+                                        <option value="otros">Otros / Consulta General</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Detalles de tu consulta</label>
+                                <textarea id="mensaje" rows="5" placeholder="Cuéntanos cómo podemos ayudarte o describe la falla de tu vehículo..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary btn-submit">
+                                Enviar Mensaje <i class="fas fa-paper-plane" style="margin-left: 8px;"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about animate-on-scroll slide-up">
+                <a href="index.html" class="logo">
+                    <img src="img/WhatsApp Image 2026-06-13 at 8.31.22 PM.jpeg" alt="Logo V&C Diesel" class="logo-img" style="max-height: 50px; display: inline-block;">
+                </a>
+                <p>Taller mecánico automotriz especializado en brindar el mejor mantenimiento y reparación para asegurar la máxima eficiencia de tu vehículo.</p>
+            </div>
+            <div class="footer-links animate-on-scroll slide-up delay-1">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact animate-on-scroll slide-up delay-2">
+                <h3>Ubícanos</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> AV. EVITAMIENTO LOTE. D APV. QUISPIQUILLA CHICO CUSCO - CUSCO - SAN SEBASTIAN</li>
+                    <li><i class="fas fa-phone-alt"></i> +51 900 000 000</li>
+                    <li><i class="fas fa-envelope"></i> contacto@vycdiesel.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 V&C CAR SOLUTIONS S.A.C. Todos los derechos reservados. | RUC: 20614879816</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/51900000000" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script>
+        const btn = document.getElementById('mobileMenuBtn');
+        const navbar = document.getElementById('navbar');
+
+        btn.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15 
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); 
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
